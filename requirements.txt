@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlalchemy>=2
+pydantic[email]
+pyjwt
+bcrypt
+anthropic
+fastembed
+pytest
+httpx
